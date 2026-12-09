@@ -1,0 +1,4 @@
+#Sun Dec 06 23:02:29 GMT-03:00 2026
+base.0=C\:\\Users\\Bruno\\Documents\\Projetos\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

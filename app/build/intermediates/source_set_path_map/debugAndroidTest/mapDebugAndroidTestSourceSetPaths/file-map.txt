@@ -1,0 +1,4 @@
+br.com.precodemercado.test.app-androidTest-0 C:\Users\Bruno\Documents\Projetos\app\build\generated\res\resValues\androidTest\debug
+br.com.precodemercado.test.app-mergeDebugAndroidTestResources-1 C:\Users\Bruno\Documents\Projetos\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+br.com.precodemercado.test.app-mergeDebugAndroidTestResources-2 C:\Users\Bruno\Documents\Projetos\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+br.com.precodemercado.test.app-debugAndroidTest-3 C:\Users\Bruno\Documents\Projetos\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
